@@ -1,0 +1,76 @@
+{
+  "PER_DATA": {
+    "NP": {
+      "e_layers": 3,
+      "d_ff": 512,
+      "batch_size": 4
+    },
+    "PJM": {
+      "e_layers": 3,
+      "d_ff": 2048,
+      "batch_size": 16
+    },
+    "BE": {
+      "e_layers": 2,
+      "d_ff": 512,
+      "batch_size": 16
+    },
+    "FR": {
+      "e_layers": 2,
+      "d_ff": 2048,
+      "batch_size": 16
+    },
+    "DE": {
+      "e_layers": 1,
+      "d_ff": 2048,
+      "batch_size": 4
+    }
+  },
+  "PER_DATA_CL": {
+    "NP": {
+      "patch_len": 16,
+      "d_model": 768,
+      "d_ff": 2048,
+      "alpha": 1.0,
+      "beta": 1.0,
+      "batch_size": 8,
+      "learning_rate": 0.001
+    },
+    "PJM": {
+      "patch_len": 16,
+      "d_model": 1024,
+      "d_ff": 4096,
+      "alpha": 1.0,
+      "beta": 1.0,
+      "batch_size": 4,
+      "learning_rate": 0.001
+    },
+    "BE": {
+      "patch_len": 24,
+      "d_model": 1024,
+      "d_ff": 2048,
+      "alpha": 1.0,
+      "beta": 1.0,
+      "batch_size": 8,
+      "learning_rate": 0.001
+    },
+    "FR": {
+      "patch_len": 24,
+      "d_model": 1024,
+      "d_ff": 2048,
+      "alpha": 2.0,
+      "beta": 1.0,
+      "batch_size": 16,
+      "learning_rate": 0.0001
+    },
+    "DE": {
+      "patch_len": 16,
+      "d_model": 1024,
+      "d_ff": 2048,
+      "alpha": 2.0,
+      "beta": 1.0,
+      "batch_size": 16,
+      "learning_rate": 0.001
+    }
+  }
+}

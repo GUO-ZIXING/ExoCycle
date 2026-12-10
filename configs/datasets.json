@@ -1,0 +1,47 @@
+[
+  {
+    "market": "NP",
+    "frozen_benchmark_sha256": "0388d98d574f4b56e132a07fa693d392c3bca13bf3b4ef0de53f5049e205f02c",
+    "frozen_benchmark_bytes": 1726594,
+    "zenodo_url": "https://zenodo.org/records/4624805/files/NP.csv?download=1",
+    "zenodo_sha256": "a077763129e9b01dc0f9d27ef4376db4c6bbbe3e16d3bb7df47a10b20d0fdee7",
+    "zenodo_md5": "258137f235c5d10a07599bfa07a1adbe",
+    "zenodo_to_benchmark_parity": "exact_numeric_match (max_abs_diff=0.0; bounded_numeric_sha256 identical)"
+  },
+  {
+    "market": "PJM",
+    "frozen_benchmark_sha256": "dd3fe28f2bf332dce4f365a77e99634d68e0b753e6fb8923d6539ac85fbacc6e",
+    "frozen_benchmark_bytes": 2012776,
+    "zenodo_url": "https://zenodo.org/records/4624805/files/PJM.csv?download=1",
+    "zenodo_sha256": "8596cff7a87cf47f9ee2215bd2af9fc8d6950d57339de9e06c87bad2efd407c6",
+    "zenodo_md5": "bf78d77746b0331c46ceecfbd6bc9592",
+    "zenodo_to_benchmark_parity": "float_format_equivalent (max_abs_diff=1.14e-13; train mean/std diff=0.0)"
+  },
+  {
+    "market": "BE",
+    "frozen_benchmark_sha256": "93ca5ab6614adef1e93e561d5fd6868588c035ea68a676c9423462113303e8ab",
+    "frozen_benchmark_bytes": 1793351,
+    "zenodo_url": "https://zenodo.org/records/4624805/files/BE.csv?download=1",
+    "zenodo_sha256": "e05ce0b1d869bff23d81faac4737c623bfeedc65c1965d792c8b509e20c65a20",
+    "zenodo_md5": "7fce0c3c9ecdf2be63e0ca20eebce346",
+    "zenodo_to_benchmark_parity": "exact_numeric_match (max_abs_diff=0.0; bounded_numeric_sha256 identical)"
+  },
+  {
+    "market": "FR",
+    "frozen_benchmark_sha256": "86b7fdc47f71f7bb968beb9c89d5ba32e6045c22f1d75d58d820178595f40201",
+    "frozen_benchmark_bytes": 1815667,
+    "zenodo_url": "https://zenodo.org/records/4624805/files/FR.csv?download=1",
+    "zenodo_sha256": "ee8b07cbf9204de8a222954936695fb36fb5d344a7ab4a4a9e27d4107d633a5d",
+    "zenodo_md5": "0553b88c054ff76b2ecff63192abf04c",
+    "zenodo_to_benchmark_parity": "exact_numeric_match (max_abs_diff=0.0; bounded_numeric_sha256 identical)"
+  },
+  {
+    "market": "DE",
+    "frozen_benchmark_sha256": "5819b0b6eff8435e9d221a5330134be63ca6dbbd8d771b31ba6cb1acd943ffa8",
+    "frozen_benchmark_bytes": 1914628,
+    "zenodo_url": "https://zenodo.org/records/4624805/files/DE.csv?download=1",
+    "zenodo_sha256": "e421cf4eb160cecfec6c7c8222e7168b3c751d0dd6771ba21401784f3f2a4565",
+    "zenodo_md5": "fac89ade3da150c908922331d98f14d6",
+    "zenodo_to_benchmark_parity": "partial_covariate_difference (OT and Ampirion load exact max_abs_diff=0.0; Zenodo supplies PV+Wind Forecast whereas frozen TimeXer EPF DE.csv supplies Wind power forecast)"
+  }
+]

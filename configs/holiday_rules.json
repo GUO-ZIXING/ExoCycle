@@ -1,0 +1,219 @@
+{
+  "source_script": "results/round5/exp1_holiday/run_exp1_holiday.py",
+  "source_sha256": "7e5d7725a386cf2cae662a960a77483a2ccc791d5d0e2218000b910b67563dfa",
+  "rules": {
+    "NP_primary": {
+      "market": "NP",
+      "role": "primary",
+      "annual_rule_family": "NP_common",
+      "weekday_only": false,
+      "original_label": "NP_nordic_common_2017",
+      "scope": "Common statutory holidays across all 4 core Nord Pool countries NO/SE/FI/DK (2017-03-09 to 2017-10-14)",
+      "observance": "nominal statutory calendar date; no substitute workday additions",
+      "exception": "",
+      "original_validation_dates": {
+        "2017-04-14": "Good Friday (Fri)",
+        "2017-04-16": "Easter Sunday (Sun)",
+        "2017-04-17": "Easter Monday (Mon)",
+        "2017-05-25": "Ascension Day (Thu)",
+        "2017-06-04": "Whit Sunday (Sun)"
+      }
+    },
+    "NP_nordic_common_weekday": {
+      "market": "NP",
+      "role": "sensitivity",
+      "annual_rule_family": "NP_common",
+      "weekday_only": true,
+      "original_label": "NP_nordic_common_weekday",
+      "scope": "Common Nordic statutory holidays falling on Mon-Fri only",
+      "observance": "nominal statutory calendar date; no substitute workday additions",
+      "exception": "",
+      "original_validation_dates": {
+        "2017-04-14": "Good Friday (Fri)",
+        "2017-04-17": "Easter Monday (Mon)",
+        "2017-05-25": "Ascension Day (Thu)"
+      }
+    },
+    "NP_NO": {
+      "market": "NP",
+      "role": "sensitivity",
+      "annual_rule_family": "NP_NO",
+      "weekday_only": false,
+      "original_label": "NP_NO_2017",
+      "scope": "Norway national statutory holidays (2017-03-09 to 2017-10-14)",
+      "observance": "nominal statutory calendar date; no substitute workday additions",
+      "exception": "",
+      "original_validation_dates": {
+        "2017-04-13": "Maundy Thursday (Thu)",
+        "2017-04-14": "Good Friday (Fri)",
+        "2017-04-16": "Easter Sunday (Sun)",
+        "2017-04-17": "Easter Monday (Mon)",
+        "2017-05-01": "Labour Day (Mon)",
+        "2017-05-17": "Constitution Day (Wed)",
+        "2017-05-25": "Ascension Day (Thu)",
+        "2017-06-04": "Whit Sunday (Sun)",
+        "2017-06-05": "Whit Monday (Mon)"
+      }
+    },
+    "NP_SE": {
+      "market": "NP",
+      "role": "sensitivity",
+      "annual_rule_family": "NP_SE",
+      "weekday_only": false,
+      "original_label": "NP_SE_2017",
+      "scope": "Sweden national statutory holidays (2017-03-09 to 2017-10-14)",
+      "observance": "nominal statutory calendar date; no substitute workday additions",
+      "exception": "",
+      "original_validation_dates": {
+        "2017-04-14": "Good Friday (Fri)",
+        "2017-04-16": "Easter Sunday (Sun)",
+        "2017-04-17": "Easter Monday (Mon)",
+        "2017-05-01": "Labour Day (Mon)",
+        "2017-05-25": "Ascension Day (Thu)",
+        "2017-06-04": "Whit Sunday (Sun)",
+        "2017-06-06": "National Day of Sweden (Tue)",
+        "2017-06-24": "Midsummer Day (Sat)"
+      }
+    },
+    "PJM_primary": {
+      "market": "PJM",
+      "role": "primary",
+      "annual_rule_family": "PJM_federal",
+      "weekday_only": false,
+      "original_label": "PJM_us_federal_2017",
+      "scope": "US Federal statutory holidays common across PJM states (2017-03-09 to 2017-10-14)",
+      "observance": "nominal statutory calendar date; no substitute workday additions",
+      "exception": "",
+      "original_validation_dates": {
+        "2017-05-29": "Memorial Day (Mon)",
+        "2017-07-04": "Independence Day (Tue)",
+        "2017-09-04": "Labor Day (Mon)",
+        "2017-10-09": "Columbus Day (Mon)"
+      }
+    },
+    "PJM_NERC_major": {
+      "market": "PJM",
+      "role": "sensitivity",
+      "annual_rule_family": "PJM_NERC",
+      "weekday_only": false,
+      "original_label": "PJM_NERC_major_2017",
+      "scope": "NERC/PJM major power-grid holidays excluding Columbus Day (2017-03-09 to 2017-10-14)",
+      "observance": "nominal statutory calendar date; no substitute workday additions",
+      "exception": "",
+      "original_validation_dates": {
+        "2017-05-29": "Memorial Day (Mon)",
+        "2017-07-04": "Independence Day (Tue)",
+        "2017-09-04": "Labor Day (Mon)"
+      }
+    },
+    "BE_primary": {
+      "market": "BE",
+      "role": "primary",
+      "annual_rule_family": "BE",
+      "weekday_only": false,
+      "original_label": "BE_national_2015",
+      "scope": "Belgium nationwide statutory holidays (2015-03-17 to 2015-10-22)",
+      "observance": "nominal statutory calendar date; no substitute workday additions",
+      "exception": "",
+      "original_validation_dates": {
+        "2015-04-06": "Easter Monday (Mon)",
+        "2015-05-01": "Labour Day (Fri)",
+        "2015-05-14": "Ascension Day (Thu)",
+        "2015-05-25": "Whit Monday (Mon)",
+        "2015-07-21": "Belgian National Day (Tue)",
+        "2015-08-15": "Assumption of Mary (Sat)"
+      }
+    },
+    "BE_weekday_only": {
+      "market": "BE",
+      "role": "sensitivity",
+      "annual_rule_family": "BE",
+      "weekday_only": true,
+      "original_label": "BE_weekday_only",
+      "scope": "BE nationwide statutory holidays falling on Mon-Fri only",
+      "observance": "nominal statutory calendar date; no substitute workday additions",
+      "exception": "",
+      "original_validation_dates": {
+        "2015-04-06": "Easter Monday (Mon)",
+        "2015-05-01": "Labour Day (Fri)",
+        "2015-05-14": "Ascension Day (Thu)",
+        "2015-05-25": "Whit Monday (Mon)",
+        "2015-07-21": "Belgian National Day (Tue)"
+      }
+    },
+    "FR_primary": {
+      "market": "FR",
+      "role": "primary",
+      "annual_rule_family": "FR",
+      "weekday_only": false,
+      "original_label": "FR_national_2015",
+      "scope": "France nationwide statutory jours feries (2015-03-17 to 2015-10-22)",
+      "observance": "nominal statutory calendar date; no substitute workday additions",
+      "exception": "",
+      "original_validation_dates": {
+        "2015-04-06": "Easter Monday (Mon)",
+        "2015-05-01": "Labour Day (Fri)",
+        "2015-05-08": "WWII Victory Day (Fri)",
+        "2015-05-14": "Ascension Day (Thu)",
+        "2015-05-25": "Whit Monday (Mon)",
+        "2015-07-14": "Bastille Day (Tue)",
+        "2015-08-15": "Assumption of Mary (Sat)"
+      }
+    },
+    "FR_weekday_only": {
+      "market": "FR",
+      "role": "sensitivity",
+      "annual_rule_family": "FR",
+      "weekday_only": true,
+      "original_label": "FR_weekday_only",
+      "scope": "FR nationwide statutory holidays falling on Mon-Fri only",
+      "observance": "nominal statutory calendar date; no substitute workday additions",
+      "exception": "",
+      "original_validation_dates": {
+        "2015-04-06": "Easter Monday (Mon)",
+        "2015-05-01": "Labour Day (Fri)",
+        "2015-05-08": "WWII Victory Day (Fri)",
+        "2015-05-14": "Ascension Day (Thu)",
+        "2015-05-25": "Whit Monday (Mon)",
+        "2015-07-14": "Bastille Day (Tue)"
+      }
+    },
+    "DE_primary": {
+      "market": "DE",
+      "role": "primary",
+      "annual_rule_family": "DE",
+      "weekday_only": false,
+      "original_label": "DE_national_2016",
+      "scope": "Germany nationwide statutory holidays (2016-03-16 to 2016-10-21)",
+      "observance": "nominal statutory calendar date; no substitute workday additions",
+      "exception": "DE 2017-10-31 nationwide Reformation Day",
+      "original_validation_dates": {
+        "2016-03-25": "Good Friday / Karfreitag (Fri)",
+        "2016-03-28": "Easter Monday / Ostermontag (Mon)",
+        "2016-05-01": "Labour Day / Tag der Arbeit (Sun)",
+        "2016-05-05": "Ascension Day / Christi Himmelfahrt (Thu)",
+        "2016-05-16": "Whit Monday / Pfingstmontag (Mon)",
+        "2016-10-03": "German Unity Day / Tag der Deutschen Einheit (Mon)"
+      }
+    },
+    "DE_weekday_only": {
+      "market": "DE",
+      "role": "sensitivity",
+      "annual_rule_family": "DE",
+      "weekday_only": true,
+      "original_label": "DE_weekday_only",
+      "scope": "DE nationwide statutory holidays falling on Mon-Fri only",
+      "observance": "nominal statutory calendar date; no substitute workday additions",
+      "exception": "DE 2017-10-31 nationwide Reformation Day",
+      "original_validation_dates": {
+        "2016-03-25": "Good Friday (Fri)",
+        "2016-03-28": "Easter Monday (Mon)",
+        "2016-05-05": "Ascension Day (Thu)",
+        "2016-05-16": "Whit Monday (Mon)",
+        "2016-10-03": "German Unity Day (Mon)"
+      }
+    }
+  },
+  "extension": "Same statutory scopes and nominal date rules extended before test access; no observed/substitute workday additions. Annual extension and observance clarification are explicit review items.",
+  "test_targets_read": false
+}

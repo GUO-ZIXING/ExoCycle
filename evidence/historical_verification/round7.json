@@ -1,0 +1,21 @@
+{
+  "runs_completed": 43,
+  "checkpoints_verified": 43,
+  "preds_verified": 43,
+  "hash_pairings_verified": 43,
+  "max_npz_mse_abs_diff": 5.41016154098628e-09,
+  "max_npz_mae_abs_diff": 1.901828527994809e-09,
+  "total_gpu_s": 13854.67,
+  "total_gpu_h": 3.8485,
+  "budget_cap_h": 9.0,
+  "gpu_by_control_h": {
+    "B": 0.8697,
+    "A": 2.9788
+  },
+  "gpu_by_model_h": {
+    "DLinear": 0.8697,
+    "iTransformer": 0.8979,
+    "TimeXer": 2.0809
+  },
+  "status": "PASS"
+}

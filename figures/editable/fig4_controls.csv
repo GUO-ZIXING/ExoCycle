@@ -1,0 +1,11 @@
+regime,label,mse_pct,lo,hi,seeds,note
+"Validation (DE, TimeXer)",A168,-3.48,,,3/3,Round 3 ref
+"Validation (DE, TimeXer)",A' (gated),6.36,,,0/3,gate g=1.71
+"Validation (DE, TimeXer)",A'+B' (exo+gate),6.95,,,0/3,gate g=1.76
+"Validation (DE, TimeXer)",s·T (static),7.23,,,0/3,Round 4c
+"Test (NP, PatchTST)",NP A168 (3s),-4.198857383766444,,,2/3,historical 3 seeds
+"Test (NP, PatchTST)",NP Calendar (3s),-0.7829506013962709,-5.049150715055851,3.0894036099362956,2/3,CalendarPatchTST
+"Test (FR, PatchTST)",FR A168 (3s),-1.4990508019297666,,,2/3,historical 3 seeds
+"Test (FR, PatchTST)",FR Calendar (3s),5.595969959946318,3.1425594171116384,16.843441510463645,2/3,CalendarPatchTST
+"Test (DE, PatchTST)",DE A168 (3s),3.1394658766498913,,,2/3,historical 3 seeds
+"Test (DE, PatchTST)",DE Calendar (3s),7.130418645424387,1.0493256034319995,12.936677181403438,0/3,CalendarPatchTST

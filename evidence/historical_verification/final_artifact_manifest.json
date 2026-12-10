@@ -1,0 +1,26 @@
+{
+  "status": "finalized",
+  "files": {
+    "REPORT_round6.md": "b6918077523b1b37bb22c67c340b089f594a98515d17afcd0d64907180a2d23e",
+    "HANDOFF_round6.md": "ae84aa0df233e250a1f8a6b31370208d3ded759bd73bfddad513238a5b4f5885",
+    "results/round6/final_verification.csv": "56b09bc713a267b4ddacee37da32c1c8048cf4e132a7d1a87113ea5478770306",
+    "results/round6/final_verification.json": "89db0687f2aacb820879b1e26d3fd767eb577f680b9d3e6a254d39bf4e412dcd",
+    "results/round6/runs.jsonl": "ded8bb125c4ab18ff76b8127e4e141d00adfd81706473c9d5de6c546b8a0dcb3",
+    "results/round6/paired.csv": "3b31a57e9b4e9c50ad40e5c2778ad9f6503fde71d89c87fadd51244f00b61054",
+    "results/round6/summary.csv": "320d9fef1500aa230f4889144b6fb1f9fcba05dbc089093d2df3ce064ba1edd8",
+    "results/round6/temporal_uncertainty.csv": "7605582a8cb75438d1234ef400c49902be5ffb05f8d46f9c18c10ef58ea0dcf8",
+    "results/round6/configuration_summary.csv": "a95d7c434fef75ff169d4b9f9434f6af94d90dc7cf08b6e1255d0edbd9e9d00a",
+    "results\\round6\\bootstrap_starts.npy": "ae7ddedb8fb45cc9abfaaf2c05ad3fa7b76dcde19f435e383ae982ca1f1f0f29",
+    "results/round6/holiday/calendar_definitions.csv": "80c53b98e484d74192d116b33745fef3601c198c32cd63c399c03a32328f4c9b",
+    "results/round6/holiday/calendar_sensitivities.csv": "ed1d6a39bc55f3cf62c37b2b4dea44bbc9a5bcd573477ff1aab29055aaabdadc",
+    "results/round6/holiday/calendar_sensitivity_summary.csv": "ad692b219aeb380f84f22d500a6052258e4cc036568c114bbb570253cff17018",
+    "results/round6/holiday/date_concentration.csv": "e22b2d7b82b3ca4533d6ed5af7fea5116c380c7bdd07edcdd920d15706ac0cb9",
+    "results/round6/holiday/date_contributions.csv": "9a399fc2384a8f03fb7702e9c81ba5061084a5659b581f95cc7d9d50f422175d",
+    "results/round6/holiday/per_seed.csv": "d65ad80697bddfc2a300ad379c2d9690f7b81257a8243629a76e88d26f21d377",
+    "results/round6/holiday/spike_sensitivities.csv": "ed7730449728addd8f380d6d9a920a29a31055ce7806ca617a7febf126b5ff3e",
+    "results/round6/holiday/spike_sensitivity_summary.csv": "91fc880dd5b534798db1355e7f1f3b8605713bf537c8e61a3f037c43fa6ee159",
+    "results/round6/holiday/summary.csv": "a078f3154fd4cbe106e512fe15f9524d37c85bfd2758753e606a279cc75e59c3"
+  },
+  "prediction_hash_index": "results/round6/runs.jsonl",
+  "completion": "results/round6/completion.json"
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Time-Series-Library",
+    "role": "lawful_runtime_backbone_provider",
+    "url": "https://github.com/thuml/Time-Series-Library",
+    "revision": "b661491f847f684b57c63d07997f0d30ce8d5604",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2021 THUML @ Tsinghua University",
+    "local_dir": "TimeXer",
+    "notes": "Verified 0 diff lines vs historical TimeXer checkout on models/{TimeXer,iTransformer,PatchTST,DLinear}.py, layers/{Embed,SelfAttention_Family,Transformer_EncDec,Autoformer_EncDec,Conv_Blocks}.py, utils/timefeatures.py, data_provider/data_factory.py::data_provider, and data_provider/data_loader.py::Dataset_Custom."
+  },
+  {
+    "name": "CrossLinear",
+    "role": "vendored_mit_backbone",
+    "url": "https://github.com/mumiao2000/CrossLinear",
+    "revision": "d22366e2f59ced560a02b2b1c7cc673e3c02a13f",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2025 LINKE Lab",
+    "local_dir": "CrossLinear_official"
+  },
+  {
+    "name": "neuralforecast",
+    "role": "pip_dependency_native_nbeatsx",
+    "url": "https://github.com/Nixtla/neuralforecast",
+    "revision": "v2.0.1",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2024 Nixtla"
+  },
+  {
+    "name": "epftoolbox_zenodo_4624805",
+    "role": "official_epf_benchmark_data_source",
+    "url": "https://doi.org/10.5281/zenodo.4624805",
+    "software_url": "https://github.com/jeslago/epftoolbox",
+    "revision": "zenodo-4624805 (2021-03-20)",
+    "license": "Apache-2.0 (software); Zenodo other-open (data; market provider terms also apply)"
+  },
+  {
+    "name": "TimeXer_historical_provenance",
+    "role": "historical_experiment_reference_only_not_redistributed",
+    "url": "https://github.com/thuml/TimeXer",
+    "revision": "76011909357972bd55a27adba2e1be994d81b327",
+    "license": "NO_ROOT_LICENSE_OBSERVED (HTTP 404 on GitHub license API; do not redistribute)"
+  }
+]

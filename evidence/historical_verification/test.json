@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "verified_configurations": 404,
+  "paired_metric_rows": 536,
+  "seed_group_summary_rows": 312,
+  "reproduced_interval_rows": 112,
+  "max_interval_reproduction_gap": 0.0,
+  "holiday_decomposition_rows": 300,
+  "max_holiday_identity_gap": 2.0816681711721685e-17,
+  "primary_labels": {
+    "mixed seed result": 11,
+    "adverse replication": 4,
+    "favorable replication": 15
+  },
+  "primary_negative_means": 21,
+  "primary_temporal_labels": {
+    "inconclusive temporal direction": 17,
+    "conditional decrease": 11,
+    "conditional increase": 2
+  },
+  "scientific_decision_rules_changed": false,
+  "verified_at": "2026-12-09T15:15:30.551622+00:00",
+  "new_inference_runs": 0,
+  "raw_test_csv_reads": 0
+}

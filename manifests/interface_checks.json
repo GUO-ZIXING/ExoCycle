@@ -1,0 +1,41 @@
+{
+  "scope": "synthetic CPU forwards and autograd only; no optimizer steps; tested against MIT thuml/Time-Series-Library@b661491f847f684b57c63d07997f0d30ce8d5604",
+  "models": [
+    {
+      "model": "TimeXer",
+      "backbone_source": "thuml/Time-Series-Library@b661491f (MIT)",
+      "zero_cycle_max_gap": 0.0,
+      "finite_cycle_gradient": true
+    },
+    {
+      "model": "iTransformer",
+      "backbone_source": "thuml/Time-Series-Library@b661491f (MIT)",
+      "zero_cycle_max_gap": 0.0,
+      "finite_cycle_gradient": true
+    },
+    {
+      "model": "CrossLinear",
+      "backbone_source": "CrossLinear_official (MIT)",
+      "zero_cycle_max_gap": 0.0,
+      "finite_cycle_gradient": true
+    },
+    {
+      "model": "PatchTST",
+      "backbone_source": "thuml/Time-Series-Library@b661491f (MIT)",
+      "zero_cycle_max_gap": 0.0,
+      "finite_cycle_gradient": true
+    },
+    {
+      "model": "DLinear",
+      "backbone_source": "thuml/Time-Series-Library@b661491f (MIT)",
+      "zero_cycle_max_gap": 0.0,
+      "finite_cycle_gradient": true
+    },
+    {
+      "model": "NBEATSx",
+      "backbone_source": "neuralforecast==2.0.1 (Apache-2.0)",
+      "zero_cycle_max_gap": 0.0,
+      "finite_cycle_gradient": true
+    }
+  ]
+}

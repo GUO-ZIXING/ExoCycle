@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "release_stage": "Phase 7B License Resolution & Release Candidate Finalization",
+  "project_license": "MIT (original ExoCycle code and documentation)",
+  "original_source_files_unchanged": 49,
+  "frozen_core_files_verified": 11,
+  "primary_summary_rows_recomputed": 60,
+  "rendered_figures_bundled_inputs": [
+    "fig3_results",
+    "fig4_diagnostics",
+    "fig5a_holiday_decomp",
+    "figS1_temporal_forest",
+    "figS2_split_coverage"
+  ],
+  "rendered_figures_local_data_verified": [
+    "fig1_motivation (via scripts/build_fig1_inputs.py)"
+  ],
+  "excluded_data_excerpt_figures": [
+    "fig2_architecture (fig2_window.csv excluded; fig2_Q.csv retained)",
+    "fig5_cases_holidays panels b-d (fig5_case_*.csv excluded; fig5_holiday_decomp.csv retained)"
+  ],
+  "syntax": "all 28 release Python sources parse cleanly; CITATION.cff YAML v1.2.0 valid",
+  "new_training_runs": 0,
+  "upstream_backbone_integration": "MIT-licensed thuml/Time-Series-Library@b661491f847f684b57c63d07997f0d30ce8d5604 (fetched on demand; 0 diff lines vs historical TimeXer on all 4 models, 5 layers, timefeatures, data_provider, Dataset_Custom; synthetic CPU parity 0.0 and finite Q gradients PASS for all 6 models)",
+  "unlicensed_TimeXer_redistributed": false,
+  "raw_datasets_or_excerpts_redistributed": false,
+  "zenodo_data_prep_verified": true,
+  "limitations": [
+    "Official Zenodo 4624805 DE.csv provides PV+Wind Forecast rather than the Wind power forecast column in the historical TimeXer benchmark DE.csv (OT and Ampirion load match with 0.0 diff; NP/BE/FR exact 0.0 diff; PJM within 1.14e-13 formatting)",
+    "Excluded checkpoints, raw prediction arrays, and dataset trajectory excerpts (fig2_window.csv, fig5_case_*.csv) prevent out-of-the-box rendering of Fig. 2 and Fig. 5 Panels b-d without local data acquisition and retraining",
+    "No clean-machine installation from scratch, full 404-run retraining, or historical checkpoint replay was executed",
+    "Secondary archival entries retain historical pairing prerequisites; external TiDE/XLinear retraining is outside the primary dispatcher",
+    "patool==4.1.0 (GPL-3.0) is an indirect runtime import of Time-Series-Library data_provider/m4.py (not used or vendored by ExoCycle)"
+  ],
+  "release_version": "v1.0.0",
+  "repository_url": "https://github.com/GUO-ZIXING/ExoCycle"
+}

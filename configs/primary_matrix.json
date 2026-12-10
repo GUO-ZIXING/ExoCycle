@@ -1,0 +1,2702 @@
+[
+  {
+    "model": "TimeXer",
+    "market": "NP",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "NP",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "NP",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "NP",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "NP",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "NP",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "NP",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "NP",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "NP",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "NP",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "PJM",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "PJM",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "PJM",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "PJM",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "PJM",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "PJM",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "PJM",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "PJM",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "PJM",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "PJM",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "BE",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "BE",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "BE",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "BE",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "BE",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "BE",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "BE",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "BE",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "BE",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "BE",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "FR",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "FR",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "FR",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "FR",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "FR",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "FR",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "FR",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "FR",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "FR",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "FR",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "DE",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "DE",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "DE",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "DE",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "DE",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "DE",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "DE",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "DE",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "DE",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "TimeXer",
+    "market": "DE",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "NP",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "NP",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "NP",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "NP",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "NP",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "NP",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "NP",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "NP",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "NP",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "NP",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "PJM",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "PJM",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "PJM",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "PJM",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "PJM",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "PJM",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "PJM",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "PJM",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "PJM",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "PJM",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "BE",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "BE",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "BE",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "BE",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "BE",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "BE",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "BE",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "BE",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "BE",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "BE",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "FR",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "FR",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "FR",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "FR",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "FR",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "FR",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "FR",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "FR",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "FR",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "FR",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "DE",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "DE",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "DE",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "DE",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "DE",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "DE",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "DE",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "DE",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "DE",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "iTransformer",
+    "market": "DE",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "NP",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "NP",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "NP",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "NP",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "NP",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "NP",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "NP",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "NP",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "NP",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "NP",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "PJM",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "PJM",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "PJM",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "PJM",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "PJM",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "PJM",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "PJM",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "PJM",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "PJM",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "PJM",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "BE",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "BE",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "BE",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "BE",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "BE",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "BE",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "BE",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "BE",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "BE",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "BE",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "FR",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "FR",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "FR",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "FR",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "FR",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "FR",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "FR",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "FR",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "FR",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "FR",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "DE",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "DE",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "DE",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "DE",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "DE",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "DE",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "DE",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "DE",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "DE",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "PatchTST",
+    "market": "DE",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "NP",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "NP",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "NP",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "NP",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "NP",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "NP",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "NP",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "NP",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "NP",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "NP",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "PJM",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "PJM",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "PJM",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "PJM",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "PJM",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "PJM",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "PJM",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "PJM",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "PJM",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "PJM",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "BE",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "BE",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "BE",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "BE",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "BE",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "BE",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "BE",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "BE",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "BE",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "BE",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "FR",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "FR",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "FR",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "FR",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "FR",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "FR",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "FR",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "FR",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "FR",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "FR",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "DE",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "DE",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "DE",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "DE",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "DE",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "DE",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "DE",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "DE",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "DE",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "DLinear",
+    "market": "DE",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "NP",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "NP",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "NP",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "NP",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "NP",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "NP",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "NP",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "NP",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "NP",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "NP",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "PJM",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "PJM",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "PJM",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "PJM",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "PJM",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "PJM",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "PJM",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "PJM",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "PJM",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "PJM",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "BE",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "BE",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "BE",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "BE",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "BE",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "BE",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "BE",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "BE",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "BE",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "BE",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "FR",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "FR",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "FR",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "FR",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "FR",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "FR",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "FR",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "FR",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "FR",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "FR",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "DE",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "DE",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "DE",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "DE",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "DE",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "DE",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "DE",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "DE",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "DE",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "CrossLinear",
+    "market": "DE",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "NP",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "NP",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "NP",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "NP",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "NP",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "NP",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "NP",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "NP",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "NP",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "NP",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "PJM",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "PJM",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "PJM",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "PJM",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "PJM",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "PJM",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "PJM",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "PJM",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "PJM",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "PJM",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "BE",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "BE",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "BE",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "BE",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "BE",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "BE",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "BE",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "BE",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "BE",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "BE",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "FR",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "FR",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "FR",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "FR",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "FR",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "FR",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "FR",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "FR",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "FR",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "FR",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "DE",
+    "seed": 2024,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "DE",
+    "seed": 2024,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "DE",
+    "seed": 2025,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "DE",
+    "seed": 2025,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "DE",
+    "seed": 2026,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "DE",
+    "seed": 2026,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "DE",
+    "seed": 2027,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "DE",
+    "seed": 2027,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "DE",
+    "seed": 2028,
+    "variant": "baseline",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  },
+  {
+    "model": "NBEATSx",
+    "market": "DE",
+    "seed": 2028,
+    "variant": "A168",
+    "seq_len": 168,
+    "pred_len": 24,
+    "period": 168
+  }
+]

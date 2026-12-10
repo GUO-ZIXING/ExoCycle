@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: "ExoCycle: Periodic Prior-Backbone Complementarity in Exogenous Electricity Price Forecasting"
+message: "If you use this software or the accompanying evaluation artifacts, please cite the manuscript and software repository."
+type: software
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
+repository-code: "https://github.com/GUO-ZIXING/ExoCycle"
+url: "https://github.com/GUO-ZIXING/ExoCycle"
+authors:
+  - family-names: "Guo"
+    given-names: "Zixing"
+    affiliation: "Independent Researcher, Yulin, Shaanxi, China"
+    orcid: "https://orcid.org/0009-0008-7250-6250"
+keywords:
+  - electricity price forecasting
+  - exogenous variables
+  - periodic prior
+  - time series forecasting
+  - reproducible machine learning
+abstract: >-
+  Research code and frozen numerical evaluation artifacts for "When 168 Parameters Help:
+  Understanding Periodic Prior-Backbone Complementarity in Exogenous Electricity Price
+  Forecasting". Implements the target-only weekly residual prior (A168) across six
+  forecasting backbone families with lawful third-party integration procedures, dataset
+  acquisition and verification scripts, and figure reproduction scripts.
+preferred-citation:
+  type: article
+  title: "When 168 Parameters Help: Understanding Periodic Prior-Backbone Complementarity in Exogenous Electricity Price Forecasting"
+  authors:
+    - family-names: "Guo"
+      given-names: "Zixing"
+      affiliation: "Independent Researcher, Yulin, Shaanxi, China"
+      orcid: "https://orcid.org/0009-0008-7250-6250"
+  year: 2026
+  notes: "Manuscript in submission preparation (target venue: Data Mining and Knowledge Discovery). Update journal, volume, pages, and DOI upon publication."
